@@ -1,0 +1,77 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-color: aqua;
+}
+
+.puzzle-piece {
+  position: absolute;
+  width: 200px;       /* image size */
+  height: 104px;      /* image size */
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  transition: left 0.1s, top 0.1s; /* smooth snapping */
+}
+
+.puzzle-piece:active {
+  cursor: grabbing;
+}
+
+.puzzle-piece img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none; /* prevents dragging the image itself */
+}
+  /*  EDIT FOR INPUT CONTAINER  */
+    .input-container {
+      display: flex; /* Use flexbox to align label and select horizontally */
+      align-items: right;
+      margin-top: 2px; /* Small space between h1 and input */
+    }
+
+    .puzzle-piece h1 {
+      position: static;      /* position relative to .puzzle-piece */
+      transform: translate(-50px, -91px); /* perfect centering */
+      margin: 0;
+      color: #fff;             /* text color */
+      font-size: 16px;         /* adjust as needed */
+      pointer-events: none;    /* so dragging works without interference */
+      text-align: center;
+      width: 90%;              /* optional, wraps longer text inside piece */
+    }
+
+    .puzzle-piece label {
+      position: static;
+      transform: translate(100px, -86px);
+      
+      margin-right: 5px;
+      font-size: 14px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .puzzle-piece select {
+      /* Style the dropdown itself */
+      position: static;
+      transform: translate(100px, -91px);
+
+      background-color: #e0f2e0; /* A lighter shade for the input */
+      border: none;
+      padding: 2px 2px;
+      font-size: 14px;
+      /* Remove default system arrow on some browsers for custom control */
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+  /*  EDIT FOR INPUT CONTAINER  */

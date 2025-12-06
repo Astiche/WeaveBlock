@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="style.css" rel="stylesheet">
+  <title>WeaveBlock</title>
+</head>
+<body>
+  <!-- Puzzle Pieces -->
+  <div class="puzzle-piece" id="piece1" style="left:50px; top:50px;">
+    <img src="assets/images/element-block.png" alt="Puzzle 1">
+    <div class="content">
+      <h1>element</h1>
+
+      <div class="input-row">
+        <div class="input-container">
+          <label for="tag-select">tag:</label>
+          <select id="tag-select" name="tag">
+            <option value="h" selected>h</option>
+            <option value="p">p</option>
+            <option value="hr">hr</option>
+            <option value="br">br</option>
+            
+
+            <!-- <option value="div">division</option> 
+            <option value="section">section</option>-->
+          </select>
+        </div>
+
+        <div class="input-container">
+          <label for="type-select">level:</label>
+          <select id="type-select" name="type">
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="puzzle-piece" id="piece2" style="left:50px; top: 160px;">
+    <img src="assets/images/element-block.png" alt="Puzzle 2">
+    <h1>attribute</h1>
+  </div>
+
+  <div class="puzzle-piece" id="piece3" style="left:50px; top:270px;">
+    <img src="assets/images/element-block.png" alt="Puzzle 3">
+    <h1>image</h1>
+  </div>
+
+  <div class="puzzle-piece" id="piece4" style="left:50px; top:380px;">
+    <img src="assets/images/element-block.png" alt="Puzzle 4">
+    <h1>function</h1>
+  </div>
+
+  <!--Add more pieces here (be sure to update interlock.js with their offsets)--> 
+
+  <!-- Scripts -->
+  <script src="js/drag.js"></script>
+  <script src="js/interlock.js"></script>
+</body>
+</html>
